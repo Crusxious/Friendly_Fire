@@ -1,0 +1,21 @@
+{
+  "cards": 210,
+  "decks": {
+    "lucas": 30,
+    "will": 30,
+    "quintus": 30,
+    "pmc": 30,
+    "cert": 30,
+    "chazz": 30,
+    "lev": 30
+  },
+  "missing_art": [],
+  "unique_art_paths": 210,
+  "support_art_files": 203,
+  "support_unique_hashes": 203,
+  "five_slot_code": true,
+  "battle_background": true,
+  "menu_music": true,
+  "space_time_audio": true,
+  "network_module": true
+}

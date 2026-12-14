@@ -1,0 +1,1829 @@
+[
+  {
+    "id": "lucas_legend_01",
+    "name": "Mirrorbound Brawler",
+    "deck": "lucas",
+    "type": "Legend",
+    "effect_type": "summon_buff",
+    "art_path": "res://art/cards_unique_final/lucas_legend_01.png",
+    "sha256": "d4c25de69205b028e9b25c2ff0303909aa10524a9df8133b3199866309efbaf1"
+  },
+  {
+    "id": "lucas_legend_02",
+    "name": "Red Moon Echo",
+    "deck": "lucas",
+    "type": "Legend",
+    "effect_type": "draw",
+    "art_path": "res://art/cards_unique_final/lucas_legend_02.png",
+    "sha256": "6519c954e31ce5d9488bf216dcb4c9e8f6c4deba47bee8c3ebd0a30ac342c3b8"
+  },
+  {
+    "id": "lucas_legend_03",
+    "name": "Void Howler",
+    "deck": "lucas",
+    "type": "Legend",
+    "effect_type": "heal",
+    "art_path": "res://art/cards_unique_final/lucas_legend_03.png",
+    "sha256": "1e03ea873bc4f201673d480381b993051cef416866289a0ef1f2206002e9c849"
+  },
+  {
+    "id": "lucas_legend_04",
+    "name": "Bottle Orbit Runner",
+    "deck": "lucas",
+    "type": "Legend",
+    "effect_type": "stun",
+    "art_path": "res://art/cards_unique_final/lucas_legend_04.png",
+    "sha256": "666b21796e669f5fd5fd431af46c0757ac6ee59d3d493bcd1f0ec6f9b697f67c"
+  },
+  {
+    "id": "lucas_legend_05",
+    "name": "Timeline Lurker",
+    "deck": "lucas",
+    "type": "Legend",
+    "effect_type": "energy",
+    "art_path": "res://art/cards_unique_final/lucas_legend_05.png",
+    "sha256": "48c84a7708d36767d5322d09e969eb901d3a6c10baaa643014136069bf00e2c6"
+  },
+  {
+    "id": "lucas_legend_06",
+    "name": "Comment Section Shade",
+    "deck": "lucas",
+    "type": "Legend",
+    "effect_type": "buff",
+    "art_path": "res://art/cards_unique_final/lucas_legend_06.png",
+    "sha256": "72917bdcea521f848699e413ab02e5febfaef44776461f94d87591c148957120"
+  },
+  {
+    "id": "lucas_legend_07",
+    "name": "Shadow Clone Spectator",
+    "deck": "lucas",
+    "type": "Legend",
+    "effect_type": "damage",
+    "art_path": "res://art/cards_unique_final/lucas_legend_07.png",
+    "sha256": "9938068b6e86b0179c3f66fddde5a44c1c8c647c05023c8d40251c6fd9ff3080"
+  },
+  {
+    "id": "lucas_legend_08",
+    "name": "Hype Collector",
+    "deck": "lucas",
+    "type": "Legend",
+    "effect_type": "hype",
+    "art_path": "res://art/cards_unique_final/lucas_legend_08.png",
+    "sha256": "8041cea24ee1bcd1efb8aa14ff6d25925917bd76da9b84ebfccd0690fec83771"
+  },
+  {
+    "id": "lucas_move_01",
+    "name": "Crack Another One",
+    "deck": "lucas",
+    "type": "Move",
+    "effect_type": "resource",
+    "art_path": "res://art/cards_unique_final/lucas_move_01.png",
+    "sha256": "6bdb7cd30bdcf17dbf2c1877bbe2b601b481022eb3cc47f5434b8176826a511d"
+  },
+  {
+    "id": "lucas_move_02",
+    "name": "Moonlit Swing",
+    "deck": "lucas",
+    "type": "Move",
+    "effect_type": "draw",
+    "art_path": "res://art/cards_unique_final/lucas_move_02.png",
+    "sha256": "af57b9829fa71af1020e1aedfa0152ec55188cedbac4f367f162108e7e9d01d6"
+  },
+  {
+    "id": "lucas_move_03",
+    "name": "Voidstep Cut",
+    "deck": "lucas",
+    "type": "Move",
+    "effect_type": "heal",
+    "art_path": "res://art/cards_unique_final/lucas_move_03.png",
+    "sha256": "81cae1b99971ae01ff6afc064bd0c564602b137437fa75536127619f556c194d"
+  },
+  {
+    "id": "lucas_move_04",
+    "name": "Backseat Combo",
+    "deck": "lucas",
+    "type": "Move",
+    "effect_type": "buff",
+    "art_path": "res://art/cards_unique_final/lucas_move_04.png",
+    "sha256": "4f64dce73f89631c9c21d7d12302897133c01d567e3087d9be50cc23c35d65de"
+  },
+  {
+    "id": "lucas_move_05",
+    "name": "Time-Slip Shuffle",
+    "deck": "lucas",
+    "type": "Move",
+    "effect_type": "energy",
+    "art_path": "res://art/cards_unique_final/lucas_move_05.png",
+    "sha256": "dd01c1b157823726df92ecae04331c3ded18a4d0ede0ad5266dda727dafa4a0d"
+  },
+  {
+    "id": "lucas_move_06",
+    "name": "Chaos Reply",
+    "deck": "lucas",
+    "type": "Move",
+    "effect_type": "stun",
+    "art_path": "res://art/cards_unique_final/lucas_move_06.png",
+    "sha256": "b6c9a64cefc3006b6b860774621faccf4cb8a15e48bcaafc8972bf791ae4b36e"
+  },
+  {
+    "id": "lucas_move_07",
+    "name": "Snapback Drift",
+    "deck": "lucas",
+    "type": "Move",
+    "effect_type": "tax",
+    "art_path": "res://art/cards_unique_final/lucas_move_07.png",
+    "sha256": "5f12e200e45057b71b72e65997805ffc6497185f5547d7b68dde13f2bdf19ec9"
+  },
+  {
+    "id": "lucas_move_08",
+    "name": "Red Eclipse",
+    "deck": "lucas",
+    "type": "Move",
+    "effect_type": "damage",
+    "art_path": "res://art/cards_unique_final/lucas_move_08.png",
+    "sha256": "c3e4851bd8de096b20c77f1c4fc7f5197faea4e32d8d7631abd6f386500f6424"
+  },
+  {
+    "id": "lucas_reaction_01",
+    "name": "Not Even Trying",
+    "deck": "lucas",
+    "type": "Reaction",
+    "effect_type": "shield",
+    "art_path": "res://art/cards_unique_final/lucas_reaction_01.png",
+    "sha256": "c8e229e5331a03c65b766eb92ab813dc4ed9c89b0ad6b546f7744ef1fea3b163"
+  },
+  {
+    "id": "lucas_reaction_02",
+    "name": "Troll Guard",
+    "deck": "lucas",
+    "type": "Reaction",
+    "effect_type": "buff",
+    "art_path": "res://art/cards_unique_final/lucas_reaction_02.png",
+    "sha256": "39944dfe27caa188854f428cf39096a3ca86682b034d2be12f414646322ac007"
+  },
+  {
+    "id": "lucas_reaction_03",
+    "name": "Comment Redirect",
+    "deck": "lucas",
+    "type": "Reaction",
+    "effect_type": "damage",
+    "art_path": "res://art/cards_unique_final/lucas_reaction_03.png",
+    "sha256": "2941421edfc76bf8d6fb8fb6e60d1d3988186f578556bed5aa414be8283ceb90"
+  },
+  {
+    "id": "lucas_reaction_04",
+    "name": "Slip the Timeline",
+    "deck": "lucas",
+    "type": "Reaction",
+    "effect_type": "draw",
+    "art_path": "res://art/cards_unique_final/lucas_reaction_04.png",
+    "sha256": "f0c4956e524b4d5f1a8740d732125cb410e717116a81d6aafea38a2c3d847fa7"
+  },
+  {
+    "id": "lucas_reaction_05",
+    "name": "Fade to Static",
+    "deck": "lucas",
+    "type": "Reaction",
+    "effect_type": "stun",
+    "art_path": "res://art/cards_unique_final/lucas_reaction_05.png",
+    "sha256": "8252a907f0a9ba62318ce7c0e4243bba47f32e5e8ebacd7718a0508b76346582"
+  },
+  {
+    "id": "lucas_reaction_06",
+    "name": "Drift Counter",
+    "deck": "lucas",
+    "type": "Reaction",
+    "effect_type": "tax",
+    "art_path": "res://art/cards_unique_final/lucas_reaction_06.png",
+    "sha256": "0846d658548f7aae6cef4f04c2a8785ce18b57c7556310887332d9ca76552ad2"
+  },
+  {
+    "id": "lucas_gear_01",
+    "name": "Omega Frames",
+    "deck": "lucas",
+    "type": "Gear",
+    "effect_type": "buff",
+    "art_path": "res://art/cards_unique_final/lucas_gear_01.png",
+    "sha256": "ec9a115e19f25184a3f772d3bfe723aa7bdcd82bb649f03233d062c1fb132d52"
+  },
+  {
+    "id": "lucas_gear_02",
+    "name": "Midnight Headset",
+    "deck": "lucas",
+    "type": "Gear",
+    "effect_type": "heal",
+    "art_path": "res://art/cards_unique_final/lucas_gear_02.png",
+    "sha256": "1389b0ecd5c21dae264c1a90b2a2cd7e3cb58872d3aed22307a10e8179b23b50"
+  },
+  {
+    "id": "lucas_gear_03",
+    "name": "Bottle of Momentum",
+    "deck": "lucas",
+    "type": "Gear",
+    "effect_type": "energy",
+    "art_path": "res://art/cards_unique_final/lucas_gear_03.png",
+    "sha256": "78754c83243032d88112b07340a3e0dfb371f05f1a20cde3690a50a16db7aa06"
+  },
+  {
+    "id": "lucas_gear_04",
+    "name": "Chrono Hoodie",
+    "deck": "lucas",
+    "type": "Gear",
+    "effect_type": "draw",
+    "art_path": "res://art/cards_unique_final/lucas_gear_04.png",
+    "sha256": "82b9b02167f56e557f9db086a6cc02de6fbfa6bcb124b59415a2124dcf1c9a3e"
+  },
+  {
+    "id": "lucas_finale_01",
+    "name": "I Traveled Through Space and Time",
+    "deck": "lucas",
+    "type": "Finale",
+    "effect_type": "rewind",
+    "art_path": "res://art/cards_unique_final/lucas_finale_01.png",
+    "sha256": "f78e7bcc135237ae618d1bc34e731d1cfd0b02aed428d1b4e79445d483200b97"
+  },
+  {
+    "id": "lucas_finale_02",
+    "name": "Blood Moon Overture",
+    "deck": "lucas",
+    "type": "Finale",
+    "effect_type": "resource",
+    "art_path": "res://art/cards_unique_final/lucas_finale_02.png",
+    "sha256": "6f88144c70707c62bc643e640fbad8a53a6aba8e9ed5751823bb8df9bce87e7d"
+  },
+  {
+    "id": "lucas_finale_03",
+    "name": "Last Laugh Loop",
+    "deck": "lucas",
+    "type": "Finale",
+    "effect_type": "revive",
+    "art_path": "res://art/cards_unique_final/lucas_finale_03.png",
+    "sha256": "f97898e94aa837d5c05affe0ce0e2279f0c2bddd0a6a7d4f79228cacacfce699"
+  },
+  {
+    "id": "will_legend_01",
+    "name": "Syntax Sentry",
+    "deck": "will",
+    "type": "Legend",
+    "effect_type": "summon_buff",
+    "art_path": "res://art/cards_unique_final/will_legend_01.png",
+    "sha256": "64d778e45b1d30fd033c013569a33d27aea92d5ea1607e87883922ba86e0f305"
+  },
+  {
+    "id": "will_legend_02",
+    "name": "Comma Cleric",
+    "deck": "will",
+    "type": "Legend",
+    "effect_type": "draw",
+    "art_path": "res://art/cards_unique_final/will_legend_02.png",
+    "sha256": "b5b11b1512680d1847149bbfcf8d353c9d4d04b95e6e038940b636ec381b422c"
+  },
+  {
+    "id": "will_legend_03",
+    "name": "Homophone Hunter",
+    "deck": "will",
+    "type": "Legend",
+    "effect_type": "heal",
+    "art_path": "res://art/cards_unique_final/will_legend_03.png",
+    "sha256": "792f3dfe466a6e5f0ec168c653b58017168cc89affa7f603a6515626130c5e8e"
+  },
+  {
+    "id": "will_legend_04",
+    "name": "Proofread Paladin",
+    "deck": "will",
+    "type": "Legend",
+    "effect_type": "stun",
+    "art_path": "res://art/cards_unique_final/will_legend_04.png",
+    "sha256": "38900876079c82c610127bd955dfa42681ec7d53dc6647179234e2f89552be92"
+  },
+  {
+    "id": "will_legend_05",
+    "name": "Clarity Archivist",
+    "deck": "will",
+    "type": "Legend",
+    "effect_type": "energy",
+    "art_path": "res://art/cards_unique_final/will_legend_05.png",
+    "sha256": "ae6c2fb2c33bfd5dd78864b54f1efa35e00ecd8c4ea9afe132cbd9b506b89c83"
+  },
+  {
+    "id": "will_legend_06",
+    "name": "Definition Duelist",
+    "deck": "will",
+    "type": "Legend",
+    "effect_type": "buff",
+    "art_path": "res://art/cards_unique_final/will_legend_06.png",
+    "sha256": "258a4b0685c1d07d01f511e7824dcf8dc77345ad665fee5fd25a6ae7d785d85d"
+  },
+  {
+    "id": "will_legend_07",
+    "name": "Context Wizard",
+    "deck": "will",
+    "type": "Legend",
+    "effect_type": "damage",
+    "art_path": "res://art/cards_unique_final/will_legend_07.png",
+    "sha256": "0cf1bd36c7fbe7d54b2ab180a382029233e242ec96fb4028e671760797a390ea"
+  },
+  {
+    "id": "will_legend_08",
+    "name": "Fact Checker",
+    "deck": "will",
+    "type": "Legend",
+    "effect_type": "resource",
+    "art_path": "res://art/cards_unique_final/will_legend_08.png",
+    "sha256": "4c58e6b22d327e6525ed959cf4c26a3b41afe90cbc5ce4411dfa03071bfce917"
+  },
+  {
+    "id": "will_move_01",
+    "name": "Grammar Check",
+    "deck": "will",
+    "type": "Move",
+    "effect_type": "tax",
+    "art_path": "res://art/cards_unique_final/will_move_01.png",
+    "sha256": "b754f4e857ec80bbf992f23d25c8f893350e138f8d27dbe6d40de45e25217cf6"
+  },
+  {
+    "id": "will_move_02",
+    "name": "Actually...",
+    "deck": "will",
+    "type": "Move",
+    "effect_type": "draw",
+    "art_path": "res://art/cards_unique_final/will_move_02.png",
+    "sha256": "bf94bf8b3f7d967d694d5fbb2649ce2361d310844eaabe2ef962c4fab900700c"
+  },
+  {
+    "id": "will_move_03",
+    "name": "Proof of Point",
+    "deck": "will",
+    "type": "Move",
+    "effect_type": "heal",
+    "art_path": "res://art/cards_unique_final/will_move_03.png",
+    "sha256": "bc69b3cf57369d1d4d367599021a783a5f402dcd01307c4c42b423e8dd3ca04e"
+  },
+  {
+    "id": "will_move_04",
+    "name": "Edit the Record",
+    "deck": "will",
+    "type": "Move",
+    "effect_type": "buff",
+    "art_path": "res://art/cards_unique_final/will_move_04.png",
+    "sha256": "3af3cd0592b4107469c9b2e2d8f2abdfb6b946f696f666d1afe3593bbac73241"
+  },
+  {
+    "id": "will_move_05",
+    "name": "Clarify Intent",
+    "deck": "will",
+    "type": "Move",
+    "effect_type": "energy",
+    "art_path": "res://art/cards_unique_final/will_move_05.png",
+    "sha256": "fca299c9faa709f93e8a0c8b9e748f3273a5de7bfd12e7a622b4e3e9e34317b3"
+  },
+  {
+    "id": "will_move_06",
+    "name": "Mark It Wrong",
+    "deck": "will",
+    "type": "Move",
+    "effect_type": "stun",
+    "art_path": "res://art/cards_unique_final/will_move_06.png",
+    "sha256": "52433a4c1dc8102c48b90625aeb7f0c6e81c38ae86e9f909c320ea032ac9fe69"
+  },
+  {
+    "id": "will_move_07",
+    "name": "Spellbind",
+    "deck": "will",
+    "type": "Move",
+    "effect_type": "tax",
+    "art_path": "res://art/cards_unique_final/will_move_07.png",
+    "sha256": "03528f4ab2651e87e4a12b22eaf372119c291461a7ac7eb3a7a8677815db1d8e"
+  },
+  {
+    "id": "will_move_08",
+    "name": "Citation Strike",
+    "deck": "will",
+    "type": "Move",
+    "effect_type": "damage",
+    "art_path": "res://art/cards_unique_final/will_move_08.png",
+    "sha256": "8607d7ee7a06b47eea3f688a93fd01cf83946335740eafb30464ea710328f4a8"
+  },
+  {
+    "id": "will_reaction_01",
+    "name": "Red Pen Ready",
+    "deck": "will",
+    "type": "Reaction",
+    "effect_type": "shield",
+    "art_path": "res://art/cards_unique_final/will_reaction_01.png",
+    "sha256": "d2c340c7da33eded1aaaabc54b99e460c16c0f53352632da6948fdfddc89f286"
+  },
+  {
+    "id": "will_reaction_02",
+    "name": "Correction Window",
+    "deck": "will",
+    "type": "Reaction",
+    "effect_type": "buff",
+    "art_path": "res://art/cards_unique_final/will_reaction_02.png",
+    "sha256": "c430c5a2edd0e51ab68b625a58063871fef30f0adf306fbf5e6cc6cbe8d9525f"
+  },
+  {
+    "id": "will_reaction_03",
+    "name": "Footnote Snare",
+    "deck": "will",
+    "type": "Reaction",
+    "effect_type": "damage",
+    "art_path": "res://art/cards_unique_final/will_reaction_03.png",
+    "sha256": "b77577a121ddc4a3b4985ad2c66b8fefa3f31b30957dc9a84cecafc208308343"
+  },
+  {
+    "id": "will_reaction_04",
+    "name": "That Should Be Their",
+    "deck": "will",
+    "type": "Reaction",
+    "effect_type": "draw",
+    "art_path": "res://art/cards_unique_final/will_reaction_04.png",
+    "sha256": "855a5c44b5c489eb0049aec1ffa7a63faf64c7fe407c141fd08a67586123e781"
+  },
+  {
+    "id": "will_reaction_05",
+    "name": "Hold On",
+    "deck": "will",
+    "type": "Reaction",
+    "effect_type": "stun",
+    "art_path": "res://art/cards_unique_final/will_reaction_05.png",
+    "sha256": "8b2cafe8264dc61f8dddfde2e8824cb93ed1937fde57e183720a65f73d7674a1"
+  },
+  {
+    "id": "will_reaction_06",
+    "name": "Revision Barrier",
+    "deck": "will",
+    "type": "Reaction",
+    "effect_type": "tax",
+    "art_path": "res://art/cards_unique_final/will_reaction_06.png",
+    "sha256": "5b615dcbb94d99b2dade6854907dab92208aaa0f635bb028715000c2026722e2"
+  },
+  {
+    "id": "will_gear_01",
+    "name": "Golden Rulebook",
+    "deck": "will",
+    "type": "Gear",
+    "effect_type": "buff",
+    "art_path": "res://art/cards_unique_final/will_gear_01.png",
+    "sha256": "9643a51669dba4cd07762409c9bcbc98e0f3a74f5ce8dc7d4d8e8c52ed9b6c20"
+  },
+  {
+    "id": "will_gear_02",
+    "name": "Correction Quill",
+    "deck": "will",
+    "type": "Gear",
+    "effect_type": "heal",
+    "art_path": "res://art/cards_unique_final/will_gear_02.png",
+    "sha256": "0761597f3a9ae77e9055ad2becb7dde6b4cd1c8a9ff1c1c9d79d69c1e910df89"
+  },
+  {
+    "id": "will_gear_03",
+    "name": "Dictionary of Doom",
+    "deck": "will",
+    "type": "Gear",
+    "effect_type": "energy",
+    "art_path": "res://art/cards_unique_final/will_gear_03.png",
+    "sha256": "5685867b1a3c466417af536f722407de12eb02d19cea7c08a85dc83955658b34"
+  },
+  {
+    "id": "will_gear_04",
+    "name": "Blue Note Bookmark",
+    "deck": "will",
+    "type": "Gear",
+    "effect_type": "draw",
+    "art_path": "res://art/cards_unique_final/will_gear_04.png",
+    "sha256": "73a72cfac519ff66dbdfce7f800cb45d094bd02c504eae13d788f2e54e6daa18"
+  },
+  {
+    "id": "will_finale_01",
+    "name": "Educate the Room",
+    "deck": "will",
+    "type": "Finale",
+    "effect_type": "damage",
+    "art_path": "res://art/cards_unique_final/will_finale_01.png",
+    "sha256": "a31fd8c2ad022ec0018675eb557b232b9f12535df10cb86cf992d694325f540b"
+  },
+  {
+    "id": "will_finale_02",
+    "name": "Counter the Statement",
+    "deck": "will",
+    "type": "Finale",
+    "effect_type": "resource",
+    "art_path": "res://art/cards_unique_final/will_finale_02.png",
+    "sha256": "475b1138b026b9be94e1aece4e9c8def33ab68a22df09394139502bbc18f0dcd"
+  },
+  {
+    "id": "will_finale_03",
+    "name": "Perfectly Punctuated",
+    "deck": "will",
+    "type": "Finale",
+    "effect_type": "revive",
+    "art_path": "res://art/cards_unique_final/will_finale_03.png",
+    "sha256": "170d09faa37f626a6b6f06666f9e880d0b634f67f2354c06608d388ce8b8f2f9"
+  },
+  {
+    "id": "quintus_legend_01",
+    "name": "Temple Broker",
+    "deck": "quintus",
+    "type": "Legend",
+    "effect_type": "summon_buff",
+    "art_path": "res://art/cards_unique_final/quintus_legend_01.png",
+    "sha256": "cff872132fe53ebb56e40b0299028291b1b75b2abf2c667070db0246365ba9aa"
+  },
+  {
+    "id": "quintus_legend_02",
+    "name": "Aura Accountant",
+    "deck": "quintus",
+    "type": "Legend",
+    "effect_type": "draw",
+    "art_path": "res://art/cards_unique_final/quintus_legend_02.png",
+    "sha256": "36388e948a4d4124db2599b580b413cdd082c9c8672e64514ea9f83a82e1aba3"
+  },
+  {
+    "id": "quintus_legend_03",
+    "name": "Crystal Visionary",
+    "deck": "quintus",
+    "type": "Legend",
+    "effect_type": "heal",
+    "art_path": "res://art/cards_unique_final/quintus_legend_03.png",
+    "sha256": "454b2774edaea951f59be58314956c3cdc36f6131566c6f26433f9675ddf6007"
+  },
+  {
+    "id": "quintus_legend_04",
+    "name": "Wealth Monk",
+    "deck": "quintus",
+    "type": "Legend",
+    "effect_type": "stun",
+    "art_path": "res://art/cards_unique_final/quintus_legend_04.png",
+    "sha256": "dae935c62bc1975acfe34a59c35462cc3e10aed9256d1aafc93fcc78f367f50a"
+  },
+  {
+    "id": "quintus_legend_05",
+    "name": "Abundance Oracle",
+    "deck": "quintus",
+    "type": "Legend",
+    "effect_type": "energy",
+    "art_path": "res://art/cards_unique_final/quintus_legend_05.png",
+    "sha256": "27e5ee143f8962e877f7fdec2c09a71936a56ffe3ff5c524f24af2ff2836b098"
+  },
+  {
+    "id": "quintus_legend_06",
+    "name": "Moonlight Hodler",
+    "deck": "quintus",
+    "type": "Legend",
+    "effect_type": "buff",
+    "art_path": "res://art/cards_unique_final/quintus_legend_06.png",
+    "sha256": "1f0f8c72c96b44638c24f7cb1ac8f5208ed92905ca7a1e4410444206674b4291"
+  },
+  {
+    "id": "quintus_legend_07",
+    "name": "Coin Sage",
+    "deck": "quintus",
+    "type": "Legend",
+    "effect_type": "damage",
+    "art_path": "res://art/cards_unique_final/quintus_legend_07.png",
+    "sha256": "6060928a47aab570c31e88260d1dfcd6ff58b92f5ccfde117091c7b951e6295a"
+  },
+  {
+    "id": "quintus_legend_08",
+    "name": "Higher Self Banker",
+    "deck": "quintus",
+    "type": "Legend",
+    "effect_type": "resource",
+    "art_path": "res://art/cards_unique_final/quintus_legend_08.png",
+    "sha256": "53314924b1bc1db6f3cc94f556cf4d8980078199cf3738afda2f09466c276906"
+  },
+  {
+    "id": "quintus_move_01",
+    "name": "Spread the Knowledge",
+    "deck": "quintus",
+    "type": "Move",
+    "effect_type": "draw",
+    "art_path": "res://art/cards_unique_final/quintus_move_01.png",
+    "sha256": "1866f7a2fedc2636e209e2df58f3bd942aaad823a66de37905c66b7009bdde3d"
+  },
+  {
+    "id": "quintus_move_02",
+    "name": "Higher Vibration",
+    "deck": "quintus",
+    "type": "Move",
+    "effect_type": "draw",
+    "art_path": "res://art/cards_unique_final/quintus_move_02.png",
+    "sha256": "78e1d6dd7a4b58bf77e5e6b9f3ae48cfd8e2600a14992b080ee03ede51ab70ca"
+  },
+  {
+    "id": "quintus_move_03",
+    "name": "Treasure Bloom",
+    "deck": "quintus",
+    "type": "Move",
+    "effect_type": "heal",
+    "art_path": "res://art/cards_unique_final/quintus_move_03.png",
+    "sha256": "5bc9de43a05d3860b79146cac3fe72e88421eae459c460362d15ea301df0fe28"
+  },
+  {
+    "id": "quintus_move_04",
+    "name": "Enlighten Them",
+    "deck": "quintus",
+    "type": "Move",
+    "effect_type": "buff",
+    "art_path": "res://art/cards_unique_final/quintus_move_04.png",
+    "sha256": "9c28abf5d2e0d8e46df1d57cafafb7ba53af0efc1a941bea359152c5feb8e1f6"
+  },
+  {
+    "id": "quintus_move_05",
+    "name": "Moon Mission",
+    "deck": "quintus",
+    "type": "Move",
+    "effect_type": "energy",
+    "art_path": "res://art/cards_unique_final/quintus_move_05.png",
+    "sha256": "02cbc37cd0755f0f8b5c748cf0a4ba2dd252ef303a87c766536acb1ba3ef3620"
+  },
+  {
+    "id": "quintus_move_06",
+    "name": "Manifest Return",
+    "deck": "quintus",
+    "type": "Move",
+    "effect_type": "stun",
+    "art_path": "res://art/cards_unique_final/quintus_move_06.png",
+    "sha256": "1f77801aa00a42e805ed45dba56481fc4c95e40e57c28fbddab1deac805bf7eb"
+  },
+  {
+    "id": "quintus_move_07",
+    "name": "Sacred Chart",
+    "deck": "quintus",
+    "type": "Move",
+    "effect_type": "tax",
+    "art_path": "res://art/cards_unique_final/quintus_move_07.png",
+    "sha256": "45b3fe51923dc55bc2152af0a76c49134d9dabf858fb9a0bb22485e213174e08"
+  },
+  {
+    "id": "quintus_move_08",
+    "name": "Future Focus",
+    "deck": "quintus",
+    "type": "Move",
+    "effect_type": "damage",
+    "art_path": "res://art/cards_unique_final/quintus_move_08.png",
+    "sha256": "a53a943d3e8ea8e5457bbf9f25e5a0c6bd1d09af1b09bb1f857e287e9e4d47e4"
+  },
+  {
+    "id": "quintus_reaction_01",
+    "name": "Good Vibes Only",
+    "deck": "quintus",
+    "type": "Reaction",
+    "effect_type": "shield",
+    "art_path": "res://art/cards_unique_final/quintus_reaction_01.png",
+    "sha256": "9bcd45f2c213433fe46e1888ced12840a5e3479911acee2905daa14e9508f2f4"
+  },
+  {
+    "id": "quintus_reaction_02",
+    "name": "Meditation Reset",
+    "deck": "quintus",
+    "type": "Reaction",
+    "effect_type": "buff",
+    "art_path": "res://art/cards_unique_final/quintus_reaction_02.png",
+    "sha256": "613d5255ef094fba5f714bff8722719285e267c8beab9e4ec0eae548d47b6db2"
+  },
+  {
+    "id": "quintus_reaction_03",
+    "name": "Bullish Glance",
+    "deck": "quintus",
+    "type": "Reaction",
+    "effect_type": "damage",
+    "art_path": "res://art/cards_unique_final/quintus_reaction_03.png",
+    "sha256": "27fc4d95da303a288379bea0b5b01bfa972f3c51d052239314eec290522bce59"
+  },
+  {
+    "id": "quintus_reaction_04",
+    "name": "Abundance Shield",
+    "deck": "quintus",
+    "type": "Reaction",
+    "effect_type": "draw",
+    "art_path": "res://art/cards_unique_final/quintus_reaction_04.png",
+    "sha256": "c066af068166a7cdd2914c02c5febc15061c483be5cc84aa01a17b081598586d"
+  },
+  {
+    "id": "quintus_reaction_05",
+    "name": "Harmonic Pivot",
+    "deck": "quintus",
+    "type": "Reaction",
+    "effect_type": "stun",
+    "art_path": "res://art/cards_unique_final/quintus_reaction_05.png",
+    "sha256": "5c345972009dcba11131c198bb2e8556083dcf980d853e3e030137c089920dbf"
+  },
+  {
+    "id": "quintus_reaction_06",
+    "name": "Cosmic Correction",
+    "deck": "quintus",
+    "type": "Reaction",
+    "effect_type": "tax",
+    "art_path": "res://art/cards_unique_final/quintus_reaction_06.png",
+    "sha256": "7cb91fbbc1ffdfd758ee35a8ccd9c97cc694062eeea44cf72ec007487f8afe0c"
+  },
+  {
+    "id": "quintus_gear_01",
+    "name": "XRP Focus Orb",
+    "deck": "quintus",
+    "type": "Gear",
+    "effect_type": "buff",
+    "art_path": "res://art/cards_unique_final/quintus_gear_01.png",
+    "sha256": "c5e497f7c9846524dbff2e1e3c55b8abdeeb582ce5c948e8016189f248f710b2"
+  },
+  {
+    "id": "quintus_gear_02",
+    "name": "Chakra Ledger",
+    "deck": "quintus",
+    "type": "Gear",
+    "effect_type": "heal",
+    "art_path": "res://art/cards_unique_final/quintus_gear_02.png",
+    "sha256": "83e637e03edb606d5372e5a46a2194494df72f14e5820d0879f5de38861a0ecf"
+  },
+  {
+    "id": "quintus_gear_03",
+    "name": "Temple Laptop",
+    "deck": "quintus",
+    "type": "Gear",
+    "effect_type": "energy",
+    "art_path": "res://art/cards_unique_final/quintus_gear_03.png",
+    "sha256": "2b4061709845a7a38d17bedccec9540c4e64365f7cc587c376235dae61673960"
+  },
+  {
+    "id": "quintus_gear_04",
+    "name": "Mystic Mug",
+    "deck": "quintus",
+    "type": "Gear",
+    "effect_type": "draw",
+    "art_path": "res://art/cards_unique_final/quintus_gear_04.png",
+    "sha256": "9eeaba1dcb06c65c2b742a4238f6a1cc6f32dcd7e77c7a1fcdd4c184482f7708"
+  },
+  {
+    "id": "quintus_finale_01",
+    "name": "XRP to the Moon",
+    "deck": "quintus",
+    "type": "Finale",
+    "effect_type": "damage",
+    "art_path": "res://art/cards_unique_final/quintus_finale_01.png",
+    "sha256": "7f5a0f1ac82cdb2a2c13a87406a272810bb44d0ba86be6cebbdc3f7c0203ac0c"
+  },
+  {
+    "id": "quintus_finale_02",
+    "name": "Ascendant Portfolio",
+    "deck": "quintus",
+    "type": "Finale",
+    "effect_type": "resource",
+    "art_path": "res://art/cards_unique_final/quintus_finale_02.png",
+    "sha256": "670a20fa70d63b8344b4cb36003868c408c50f1dcac09d267190709f37863179"
+  },
+  {
+    "id": "quintus_finale_03",
+    "name": "The Future Is Bright",
+    "deck": "quintus",
+    "type": "Finale",
+    "effect_type": "revive",
+    "art_path": "res://art/cards_unique_final/quintus_finale_03.png",
+    "sha256": "43fdea59ee3ff3c78ef27c06da194ccbc6d8fe92d7d93fb249f35e9ba26dc8c0"
+  },
+  {
+    "id": "pmc_legend_01",
+    "name": "Royal Brandkeeper",
+    "deck": "pmc",
+    "type": "Legend",
+    "effect_type": "summon_buff",
+    "art_path": "res://art/cards_unique_final/pmc_legend_01.png",
+    "sha256": "edcb938966b9aaa4d309c725bc066e0cecebc87f6db0dfad0d234f72cc441103"
+  },
+  {
+    "id": "pmc_legend_02",
+    "name": "Vault Lion Handler",
+    "deck": "pmc",
+    "type": "Legend",
+    "effect_type": "draw",
+    "art_path": "res://art/cards_unique_final/pmc_legend_02.png",
+    "sha256": "ed28ed822f9bf59b4a1fd521f36d62bc423bf8f9980d7733228bb76f216be074"
+  },
+  {
+    "id": "pmc_legend_03",
+    "name": "Premium Mixer",
+    "deck": "pmc",
+    "type": "Legend",
+    "effect_type": "heal",
+    "art_path": "res://art/cards_unique_final/pmc_legend_03.png",
+    "sha256": "d4a7709a57c1af9b692a2297cf73b14ce3b49612525aba66e8d474a1b5facdcc"
+  },
+  {
+    "id": "pmc_legend_04",
+    "name": "Confidence Seller",
+    "deck": "pmc",
+    "type": "Legend",
+    "effect_type": "stun",
+    "art_path": "res://art/cards_unique_final/pmc_legend_04.png",
+    "sha256": "fa59bfcf845df78e80a4d188276522b891929af826c6af0682d0edebe8aaa714"
+  },
+  {
+    "id": "pmc_legend_05",
+    "name": "Luxury Formulator",
+    "deck": "pmc",
+    "type": "Legend",
+    "effect_type": "energy",
+    "art_path": "res://art/cards_unique_final/pmc_legend_05.png",
+    "sha256": "c494ad720f4452deb1ed73e4e6a99eeb01fc676261d5643770b8a078c16d5a9a"
+  },
+  {
+    "id": "pmc_legend_06",
+    "name": "Sauce Distributor",
+    "deck": "pmc",
+    "type": "Legend",
+    "effect_type": "buff",
+    "art_path": "res://art/cards_unique_final/pmc_legend_06.png",
+    "sha256": "de4c3c17a43ebb780bb4f5cff7ca293b047c4d401e3fb318770aadff500799d3"
+  },
+  {
+    "id": "pmc_legend_07",
+    "name": "Elite Closer",
+    "deck": "pmc",
+    "type": "Legend",
+    "effect_type": "damage",
+    "art_path": "res://art/cards_unique_final/pmc_legend_07.png",
+    "sha256": "c40837d4507d8cb8a8e9806ff1f3ad23392463896f925ecd183e000ec57e7ef1"
+  },
+  {
+    "id": "pmc_legend_08",
+    "name": "One Percent Apprentice",
+    "deck": "pmc",
+    "type": "Legend",
+    "effect_type": "resource",
+    "art_path": "res://art/cards_unique_final/pmc_legend_08.png",
+    "sha256": "7926f0faf599f7fa60c6f48dc5512c8aa405a8d1e735475c117a6c28e8af9bb3"
+  },
+  {
+    "id": "pmc_move_01",
+    "name": "Beard Oil Blessing",
+    "deck": "pmc",
+    "type": "Move",
+    "effect_type": "buff",
+    "art_path": "res://art/cards_unique_final/pmc_move_01.png",
+    "sha256": "468ac3c5eb4a9da43a7fbe51fb6e0cd6f58f242d8af8401129bdce9f59f6dba5"
+  },
+  {
+    "id": "pmc_move_02",
+    "name": "Premium Ingredients",
+    "deck": "pmc",
+    "type": "Move",
+    "effect_type": "draw",
+    "art_path": "res://art/cards_unique_final/pmc_move_02.png",
+    "sha256": "c3c409a2fd79f003d2fc7b9ae911a33fd259e78e64da6acf209e0861c105d543"
+  },
+  {
+    "id": "pmc_move_03",
+    "name": "Spread the Sauce",
+    "deck": "pmc",
+    "type": "Move",
+    "effect_type": "heal",
+    "art_path": "res://art/cards_unique_final/pmc_move_03.png",
+    "sha256": "af11894edc56b92c59298b3cdb4b73c3567ee06a2fc7f7ed6f7da68f79c7c9f3"
+  },
+  {
+    "id": "pmc_move_04",
+    "name": "Luxury Pitch",
+    "deck": "pmc",
+    "type": "Move",
+    "effect_type": "buff",
+    "art_path": "res://art/cards_unique_final/pmc_move_04.png",
+    "sha256": "280dd35b24940324665831b80c30664f8d4a55c81c5329d39f28621a10687fbe"
+  },
+  {
+    "id": "pmc_move_05",
+    "name": "Confidence Burst",
+    "deck": "pmc",
+    "type": "Move",
+    "effect_type": "energy",
+    "art_path": "res://art/cards_unique_final/pmc_move_05.png",
+    "sha256": "99515f2419bdbc077cde6cc74459123ab8f57f6e9ce29ba789b020d8bafe59ab"
+  },
+  {
+    "id": "pmc_move_06",
+    "name": "Royal Treatment",
+    "deck": "pmc",
+    "type": "Move",
+    "effect_type": "stun",
+    "art_path": "res://art/cards_unique_final/pmc_move_06.png",
+    "sha256": "ec595e12482f7bd0d634021ebd726d52c711d793dc2fcc1bbca15711f8994080"
+  },
+  {
+    "id": "pmc_move_07",
+    "name": "Brand Expansion",
+    "deck": "pmc",
+    "type": "Move",
+    "effect_type": "tax",
+    "art_path": "res://art/cards_unique_final/pmc_move_07.png",
+    "sha256": "60b45464fd651260f5de9f40f9fd50150c7ef5f929365d95f1c0d88100cc7d50"
+  },
+  {
+    "id": "pmc_move_08",
+    "name": "Margin Boost",
+    "deck": "pmc",
+    "type": "Move",
+    "effect_type": "damage",
+    "art_path": "res://art/cards_unique_final/pmc_move_08.png",
+    "sha256": "5757038e9c6160925e9b1dfe939d06ff626ad12fb4911d452dcae4073faff07d"
+  },
+  {
+    "id": "pmc_reaction_01",
+    "name": "Polished Response",
+    "deck": "pmc",
+    "type": "Reaction",
+    "effect_type": "shield",
+    "art_path": "res://art/cards_unique_final/pmc_reaction_01.png",
+    "sha256": "1f5d60232219fbd2195e97e42ed3934d905975f13c8d7bae83e529257a85a160"
+  },
+  {
+    "id": "pmc_reaction_02",
+    "name": "Premium Shield",
+    "deck": "pmc",
+    "type": "Reaction",
+    "effect_type": "buff",
+    "art_path": "res://art/cards_unique_final/pmc_reaction_02.png",
+    "sha256": "3aee9492c8a511cbc88e588beb1c0ca21853b0776cb98f16738a2cdb43cf31c6"
+  },
+  {
+    "id": "pmc_reaction_03",
+    "name": "No Dryness Here",
+    "deck": "pmc",
+    "type": "Reaction",
+    "effect_type": "damage",
+    "art_path": "res://art/cards_unique_final/pmc_reaction_03.png",
+    "sha256": "1d8191281cf77d90ee6b6151f80f7be41ab0ec168ec01abd0d1105701e037175"
+  },
+  {
+    "id": "pmc_reaction_04",
+    "name": "Flash Sale Feint",
+    "deck": "pmc",
+    "type": "Reaction",
+    "effect_type": "draw",
+    "art_path": "res://art/cards_unique_final/pmc_reaction_04.png",
+    "sha256": "ca7ff87def74c555c7cf683b2cf05fa9dff696210355124391ba7fa70692afd2"
+  },
+  {
+    "id": "pmc_reaction_05",
+    "name": "Executive Pivot",
+    "deck": "pmc",
+    "type": "Reaction",
+    "effect_type": "stun",
+    "art_path": "res://art/cards_unique_final/pmc_reaction_05.png",
+    "sha256": "2e46e1a27b06472d166d7293ceb2836fd4b59dc95ca6585624f83cd6065319d6"
+  },
+  {
+    "id": "pmc_reaction_06",
+    "name": "Keep It Lux",
+    "deck": "pmc",
+    "type": "Reaction",
+    "effect_type": "tax",
+    "art_path": "res://art/cards_unique_final/pmc_reaction_06.png",
+    "sha256": "91efeee1218894fdeb1e9fcd9dacb53afa57f8ad41fdff622f29a21031e1db39"
+  },
+  {
+    "id": "pmc_gear_01",
+    "name": "Beard Oil Reserve",
+    "deck": "pmc",
+    "type": "Gear",
+    "effect_type": "buff",
+    "art_path": "res://art/cards_unique_final/pmc_gear_01.png",
+    "sha256": "28df1a1bc674ee9b108561e0b8444244770a496a5126fe4d5ec558a7385d4d28"
+  },
+  {
+    "id": "pmc_gear_02",
+    "name": "Gold Chain Standard",
+    "deck": "pmc",
+    "type": "Gear",
+    "effect_type": "heal",
+    "art_path": "res://art/cards_unique_final/pmc_gear_02.png",
+    "sha256": "6cd093544c726cfc7112a7a5fac9909d2e337f0faf331018cd904d0a9675fe38"
+  },
+  {
+    "id": "pmc_gear_03",
+    "name": "Founder Crown",
+    "deck": "pmc",
+    "type": "Gear",
+    "effect_type": "energy",
+    "art_path": "res://art/cards_unique_final/pmc_gear_03.png",
+    "sha256": "04e0c360a59eeeec850412d128936e2b3bd07886ca3f7e38a0c16015ea36edb0"
+  },
+  {
+    "id": "pmc_gear_04",
+    "name": "Royal Display Case",
+    "deck": "pmc",
+    "type": "Gear",
+    "effect_type": "draw",
+    "art_path": "res://art/cards_unique_final/pmc_gear_04.png",
+    "sha256": "9c7a81e6999fa2b468d69c97cf80f4be4095e05005767f2792f48f1ced5ab639"
+  },
+  {
+    "id": "pmc_finale_01",
+    "name": "One Percent Mentality",
+    "deck": "pmc",
+    "type": "Finale",
+    "effect_type": "damage",
+    "art_path": "res://art/cards_unique_final/pmc_finale_01.png",
+    "sha256": "10e8e546403eddab44de1ff30f303f1ef99be4726e5edf7cc3e3193a041ae8ee"
+  },
+  {
+    "id": "pmc_finale_02",
+    "name": "Crowned in Profit",
+    "deck": "pmc",
+    "type": "Finale",
+    "effect_type": "resource",
+    "art_path": "res://art/cards_unique_final/pmc_finale_02.png",
+    "sha256": "ffd66c503b508ff6371b3bfa017174873faf5a185d3bef5a6b074a2267375bdb"
+  },
+  {
+    "id": "pmc_finale_03",
+    "name": "Only the Finest",
+    "deck": "pmc",
+    "type": "Finale",
+    "effect_type": "revive",
+    "art_path": "res://art/cards_unique_final/pmc_finale_03.png",
+    "sha256": "f932e1c2b56fba9b190fb77dda637821c7240c9844fe32fd3f48c8c72f37c9cc"
+  },
+  {
+    "id": "cert_legend_01",
+    "name": "Jin Main",
+    "deck": "cert",
+    "type": "Legend",
+    "effect_type": "summon_buff",
+    "art_path": "res://art/cards_unique_final/cert_legend_01.png",
+    "sha256": "f3d56e46e26cf0cf6eaf16490a7e1f14d13d4777d3536c48eed2e7ecae4c9078"
+  },
+  {
+    "id": "cert_legend_02",
+    "name": "Night Session Producer",
+    "deck": "cert",
+    "type": "Legend",
+    "effect_type": "draw",
+    "art_path": "res://art/cards_unique_final/cert_legend_02.png",
+    "sha256": "928aaa39efc5f07b3b74d47480a255d3bf03e6c207363c51e4ee22375922cdd0"
+  },
+  {
+    "id": "cert_legend_03",
+    "name": "Final Round Caller",
+    "deck": "cert",
+    "type": "Legend",
+    "effect_type": "heal",
+    "art_path": "res://art/cards_unique_final/cert_legend_03.png",
+    "sha256": "56f11a34df857665e3ee08d64472542739e3a66ad074acb58b57d1a6eca3271f"
+  },
+  {
+    "id": "cert_legend_04",
+    "name": "Break Beat Brawler",
+    "deck": "cert",
+    "type": "Legend",
+    "effect_type": "stun",
+    "art_path": "res://art/cards_unique_final/cert_legend_04.png",
+    "sha256": "b1a6c48d617f9ef86893c01dabf0c072f258f8fef6300e14c6ab52f1460c272b"
+  },
+  {
+    "id": "cert_legend_05",
+    "name": "Rage Meter Ghost",
+    "deck": "cert",
+    "type": "Legend",
+    "effect_type": "energy",
+    "art_path": "res://art/cards_unique_final/cert_legend_05.png",
+    "sha256": "27990b4205ac9a81dfce1986fb3190c3b1f280b8dc2cca0f736b505b3eec0adc"
+  },
+  {
+    "id": "cert_legend_06",
+    "name": "Rematch Instigator",
+    "deck": "cert",
+    "type": "Legend",
+    "effect_type": "buff",
+    "art_path": "res://art/cards_unique_final/cert_legend_06.png",
+    "sha256": "13a8016090397b424f43d277b172b33370e9b2fc263b5a17eeb83097903cdb49"
+  },
+  {
+    "id": "cert_legend_07",
+    "name": "Wolf Beat Summoner",
+    "deck": "cert",
+    "type": "Legend",
+    "effect_type": "damage",
+    "art_path": "res://art/cards_unique_final/cert_legend_07.png",
+    "sha256": "1971625a72168f97fe7dc249d67eda3cfc5377988022b8e4f045b3148bfbf3b9"
+  },
+  {
+    "id": "cert_legend_08",
+    "name": "Arcade Revenant",
+    "deck": "cert",
+    "type": "Legend",
+    "effect_type": "resource",
+    "art_path": "res://art/cards_unique_final/cert_legend_08.png",
+    "sha256": "bc4fb6e5e080e10e7cbc00eca3c8d88cc223edadab0af90fdc98f70be9e72e8b"
+  },
+  {
+    "id": "cert_move_01",
+    "name": "Rage Quit",
+    "deck": "cert",
+    "type": "Move",
+    "effect_type": "damage",
+    "art_path": "res://art/cards_unique_final/cert_move_01.png",
+    "sha256": "0708b715d3aad73a7c3ac0570d7149d38fdfb827d7cbb254641c35f69c93693c"
+  },
+  {
+    "id": "cert_move_02",
+    "name": "Make a Hit",
+    "deck": "cert",
+    "type": "Move",
+    "effect_type": "draw",
+    "art_path": "res://art/cards_unique_final/cert_move_02.png",
+    "sha256": "cbba74361ea65b07121b29d62406b4ad7294931dc175f4f211ed067c760aeca4"
+  },
+  {
+    "id": "cert_move_03",
+    "name": "Backdash Burst",
+    "deck": "cert",
+    "type": "Move",
+    "effect_type": "heal",
+    "art_path": "res://art/cards_unique_final/cert_move_03.png",
+    "sha256": "494105276568a25b328dbb7e682e4d78e809ac722fd44748d484a3bd2eac8978"
+  },
+  {
+    "id": "cert_move_04",
+    "name": "One More Game",
+    "deck": "cert",
+    "type": "Move",
+    "effect_type": "buff",
+    "art_path": "res://art/cards_unique_final/cert_move_04.png",
+    "sha256": "7c639d290c5c517d5874e416953c01dff8162ddc6ca3bf19b16b769fda38364c"
+  },
+  {
+    "id": "cert_move_05",
+    "name": "Studio Breaker",
+    "deck": "cert",
+    "type": "Move",
+    "effect_type": "energy",
+    "art_path": "res://art/cards_unique_final/cert_move_05.png",
+    "sha256": "b6d7748cd91d2922d2a3f37396c471b87c2781525c01122a6bf704b2ed9d3d33"
+  },
+  {
+    "id": "cert_move_06",
+    "name": "Punish Confirm",
+    "deck": "cert",
+    "type": "Move",
+    "effect_type": "stun",
+    "art_path": "res://art/cards_unique_final/cert_move_06.png",
+    "sha256": "9d8c74c7d22e11b6e9607a1e91c5b7677f91949ec32fb58f91ae4a2a950c78e5"
+  },
+  {
+    "id": "cert_move_07",
+    "name": "Red Combo Route",
+    "deck": "cert",
+    "type": "Move",
+    "effect_type": "tax",
+    "art_path": "res://art/cards_unique_final/cert_move_07.png",
+    "sha256": "5f887b1bf06d1d7ef9ad466cf89fbb362bd81743281a238200085295aa623896"
+  },
+  {
+    "id": "cert_move_08",
+    "name": "Beat Drop Kick",
+    "deck": "cert",
+    "type": "Move",
+    "effect_type": "damage",
+    "art_path": "res://art/cards_unique_final/cert_move_08.png",
+    "sha256": "dc9e36b827cbd462ec4948296236b05aa2fd73f0d16cd160beea1006d347e94d"
+  },
+  {
+    "id": "cert_reaction_01",
+    "name": "Uninstalled?",
+    "deck": "cert",
+    "type": "Reaction",
+    "effect_type": "shield",
+    "art_path": "res://art/cards_unique_final/cert_reaction_01.png",
+    "sha256": "8efdab28fbcfea8315a17ebd8db6566951fce17a349758d35263f15e35d9f40d"
+  },
+  {
+    "id": "cert_reaction_02",
+    "name": "Last Round Armor",
+    "deck": "cert",
+    "type": "Reaction",
+    "effect_type": "buff",
+    "art_path": "res://art/cards_unique_final/cert_reaction_02.png",
+    "sha256": "d1cbba4ff28c59808be577b3ca4134bd8e8068f479d6251af1a29f569188e4fb"
+  },
+  {
+    "id": "cert_reaction_03",
+    "name": "Parry the Noise",
+    "deck": "cert",
+    "type": "Reaction",
+    "effect_type": "damage",
+    "art_path": "res://art/cards_unique_final/cert_reaction_03.png",
+    "sha256": "ce25f14991e0d16e194e3f6260344ca2263dfee02770e0db73932e67094e89de"
+  },
+  {
+    "id": "cert_reaction_04",
+    "name": "Comeback Verse",
+    "deck": "cert",
+    "type": "Reaction",
+    "effect_type": "draw",
+    "art_path": "res://art/cards_unique_final/cert_reaction_04.png",
+    "sha256": "7bc502c1ecfed353ec45500e33b655dca8d09610f2a47a9267414e914ff4ef90"
+  },
+  {
+    "id": "cert_reaction_05",
+    "name": "Microphone Guard",
+    "deck": "cert",
+    "type": "Reaction",
+    "effect_type": "stun",
+    "art_path": "res://art/cards_unique_final/cert_reaction_05.png",
+    "sha256": "b3a0b23b51ccbbdc2e872ec0eb1b509287d87720196b4e5ef570c9615e4c3dce"
+  },
+  {
+    "id": "cert_reaction_06",
+    "name": "Heat Engaged",
+    "deck": "cert",
+    "type": "Reaction",
+    "effect_type": "tax",
+    "art_path": "res://art/cards_unique_final/cert_reaction_06.png",
+    "sha256": "bd19174e03e5472368a4e87e7759679818dd18c0081a94311d8e9089c0da441f"
+  },
+  {
+    "id": "cert_gear_01",
+    "name": "Wolf Medallion",
+    "deck": "cert",
+    "type": "Gear",
+    "effect_type": "buff",
+    "art_path": "res://art/cards_unique_final/cert_gear_01.png",
+    "sha256": "bdd52b680a1d0ca4604a97d553695d7799d764411d94f4a27211e4be8004a74e"
+  },
+  {
+    "id": "cert_gear_02",
+    "name": "Producer Desk",
+    "deck": "cert",
+    "type": "Gear",
+    "effect_type": "heal",
+    "art_path": "res://art/cards_unique_final/cert_gear_02.png",
+    "sha256": "0fbbc477662d0e4bee938d304955a8ca019d3cb001c9f565274d79d045d93a06"
+  },
+  {
+    "id": "cert_gear_03",
+    "name": "Fight Stick of Fire",
+    "deck": "cert",
+    "type": "Gear",
+    "effect_type": "energy",
+    "art_path": "res://art/cards_unique_final/cert_gear_03.png",
+    "sha256": "63872777617033d5c57630e29482194d48d6dd42ab1dbbb605f3b3b60fa3fff6"
+  },
+  {
+    "id": "cert_gear_04",
+    "name": "Midnight Durag",
+    "deck": "cert",
+    "type": "Gear",
+    "effect_type": "draw",
+    "art_path": "res://art/cards_unique_final/cert_gear_04.png",
+    "sha256": "5413b61c7e5f9ef01e7e1875953bd6ca3ed51b96aa771eded06f2fd4ec2ef6c3"
+  },
+  {
+    "id": "cert_finale_01",
+    "name": "We'll Run It Back",
+    "deck": "cert",
+    "type": "Finale",
+    "effect_type": "damage",
+    "art_path": "res://art/cards_unique_final/cert_finale_01.png",
+    "sha256": "5be402de8ca11d03d06c477d0da96b447b5a1c3d1c9d55f35d2eb928fed613b2"
+  },
+  {
+    "id": "cert_finale_02",
+    "name": "Final Round Finish",
+    "deck": "cert",
+    "type": "Finale",
+    "effect_type": "resource",
+    "art_path": "res://art/cards_unique_final/cert_finale_02.png",
+    "sha256": "2c462a6718b0d7d588a1ebf7ea54fd9c47494156f2e11ff1ac6f660e56566230"
+  },
+  {
+    "id": "cert_finale_03",
+    "name": "Game Set Beat",
+    "deck": "cert",
+    "type": "Finale",
+    "effect_type": "revive",
+    "art_path": "res://art/cards_unique_final/cert_finale_03.png",
+    "sha256": "d644f18a8580c97eb66b50f3c1bcb5f0626caad2f6d5800fb03cefc41ce69a2b"
+  },
+  {
+    "id": "chazz_legend_01",
+    "name": "Front Row Believer",
+    "deck": "chazz",
+    "type": "Legend",
+    "effect_type": "summon_buff",
+    "art_path": "res://art/cards_unique_final/chazz_legend_01.png",
+    "sha256": "5c5cedc60471b47e2806574ce0201a07e33a43a232984523de9fac2cee4969bc"
+  },
+  {
+    "id": "chazz_legend_02",
+    "name": "Blue Mic Captain",
+    "deck": "chazz",
+    "type": "Legend",
+    "effect_type": "draw",
+    "art_path": "res://art/cards_unique_final/chazz_legend_02.png",
+    "sha256": "3565877247a7f93dfce63b5f603814f6f5660a802efcd64ba5922e330f9978ba"
+  },
+  {
+    "id": "chazz_legend_03",
+    "name": "Cheer Squad Ace",
+    "deck": "chazz",
+    "type": "Legend",
+    "effect_type": "heal",
+    "art_path": "res://art/cards_unique_final/chazz_legend_03.png",
+    "sha256": "a6032381d04a0ee95668035fc8cc33d24df5516964a1c3733d7edc6c718a77dc"
+  },
+  {
+    "id": "chazz_legend_04",
+    "name": "Hype Caster",
+    "deck": "chazz",
+    "type": "Legend",
+    "effect_type": "stun",
+    "art_path": "res://art/cards_unique_final/chazz_legend_04.png",
+    "sha256": "4571317701fd72679c52fc271f1820d92af82ec65dbf28bed66d06c3997c3923"
+  },
+  {
+    "id": "chazz_legend_05",
+    "name": "Momentum Friend",
+    "deck": "chazz",
+    "type": "Legend",
+    "effect_type": "energy",
+    "art_path": "res://art/cards_unique_final/chazz_legend_05.png",
+    "sha256": "25ae3f2e7218f20e4a8995305712cc878fe9b9259fd898f732462c26d42b7e70"
+  },
+  {
+    "id": "chazz_legend_06",
+    "name": "Crowd Igniter",
+    "deck": "chazz",
+    "type": "Legend",
+    "effect_type": "buff",
+    "art_path": "res://art/cards_unique_final/chazz_legend_06.png",
+    "sha256": "4f2e56da685c46966fe737365c3b397eff8c53f15dbf96017b40b281769542a4"
+  },
+  {
+    "id": "chazz_legend_07",
+    "name": "Underdog Booster",
+    "deck": "chazz",
+    "type": "Legend",
+    "effect_type": "damage",
+    "art_path": "res://art/cards_unique_final/chazz_legend_07.png",
+    "sha256": "2b0b2b883e6a25cf9db54abcc02951eed6bdb24f12b62caff6f7aa3ea97d6784"
+  },
+  {
+    "id": "chazz_legend_08",
+    "name": "Support Anchor",
+    "deck": "chazz",
+    "type": "Legend",
+    "effect_type": "resource",
+    "art_path": "res://art/cards_unique_final/chazz_legend_08.png",
+    "sha256": "ab9a4ab65aded3790c07ccbf2ce4a49b493617a8d6342619e86a2a49affc5c09"
+  },
+  {
+    "id": "chazz_move_01",
+    "name": "You Got This!",
+    "deck": "chazz",
+    "type": "Move",
+    "effect_type": "buff",
+    "art_path": "res://art/cards_unique_final/chazz_move_01.png",
+    "sha256": "2b23d58796c04481fbb1aea06307b02d85b5627b6242a5100bdd12c8e042da81"
+  },
+  {
+    "id": "chazz_move_02",
+    "name": "Friendly Trash Talk",
+    "deck": "chazz",
+    "type": "Move",
+    "effect_type": "draw",
+    "art_path": "res://art/cards_unique_final/chazz_move_02.png",
+    "sha256": "bb9fc62e9de9d66cfdb8217baa411c7da3aa840057448a7612e5b1ed41effec1"
+  },
+  {
+    "id": "chazz_move_03",
+    "name": "Switch Sides",
+    "deck": "chazz",
+    "type": "Move",
+    "effect_type": "heal",
+    "art_path": "res://art/cards_unique_final/chazz_move_03.png",
+    "sha256": "b78735bc83c82149bee6a79d7f4c58ef66eb6a3d0d35d9980d31ea9bb96a0d6c"
+  },
+  {
+    "id": "chazz_move_04",
+    "name": "Crowd Surge",
+    "deck": "chazz",
+    "type": "Move",
+    "effect_type": "buff",
+    "art_path": "res://art/cards_unique_final/chazz_move_04.png",
+    "sha256": "7a805411d49658488842bd569a326283ddbbe3ce5efed090b2863247f45c5ce6"
+  },
+  {
+    "id": "chazz_move_05",
+    "name": "Encourage Again",
+    "deck": "chazz",
+    "type": "Move",
+    "effect_type": "energy",
+    "art_path": "res://art/cards_unique_final/chazz_move_05.png",
+    "sha256": "2cd0b0f1f43ef234ca16a0d2bdf525e13b1229a3cf6888a67742067d7c892d2f"
+  },
+  {
+    "id": "chazz_move_06",
+    "name": "Point and Believe",
+    "deck": "chazz",
+    "type": "Move",
+    "effect_type": "stun",
+    "art_path": "res://art/cards_unique_final/chazz_move_06.png",
+    "sha256": "9bd78a95241f6131ca222e9e9163cb0082e0425381791e619b28885a893ea041"
+  },
+  {
+    "id": "chazz_move_07",
+    "name": "Spotlight Swing",
+    "deck": "chazz",
+    "type": "Move",
+    "effect_type": "tax",
+    "art_path": "res://art/cards_unique_final/chazz_move_07.png",
+    "sha256": "dc2e82c142b15043af898698e618f6da08b8ec1b183e87f80c55760107fd4401"
+  },
+  {
+    "id": "chazz_move_08",
+    "name": "Stand-Up Energy",
+    "deck": "chazz",
+    "type": "Move",
+    "effect_type": "damage",
+    "art_path": "res://art/cards_unique_final/chazz_move_08.png",
+    "sha256": "82c199319c40f972892b2218169397e8df17e344b036e34ccc1c8bdb49085221"
+  },
+  {
+    "id": "chazz_reaction_01",
+    "name": "Instant Backup",
+    "deck": "chazz",
+    "type": "Reaction",
+    "effect_type": "shield",
+    "art_path": "res://art/cards_unique_final/chazz_reaction_01.png",
+    "sha256": "30b5d2e91346f503b5b5211735e7e4952e10537fd34a919dc1a34cd47e256506"
+  },
+  {
+    "id": "chazz_reaction_02",
+    "name": "Cheer Guard",
+    "deck": "chazz",
+    "type": "Reaction",
+    "effect_type": "buff",
+    "art_path": "res://art/cards_unique_final/chazz_reaction_02.png",
+    "sha256": "5b38e71b48dc81f212c4a0e954328e0577ba13c2be84e73d9e4ae1def7cf91ee"
+  },
+  {
+    "id": "chazz_reaction_03",
+    "name": "Not Lucas!",
+    "deck": "chazz",
+    "type": "Reaction",
+    "effect_type": "damage",
+    "art_path": "res://art/cards_unique_final/chazz_reaction_03.png",
+    "sha256": "8a00af2479876de79776f6eea47ca0d22b6ed98c7db6d982a6e5e16743465cc7"
+  },
+  {
+    "id": "chazz_reaction_04",
+    "name": "Hype Reflex",
+    "deck": "chazz",
+    "type": "Reaction",
+    "effect_type": "draw",
+    "art_path": "res://art/cards_unique_final/chazz_reaction_04.png",
+    "sha256": "d1142af091567f3f48bc67c890b3554adb6665de4fa72985941d04b1bcf9d2ec"
+  },
+  {
+    "id": "chazz_reaction_05",
+    "name": "Supportive Interruption",
+    "deck": "chazz",
+    "type": "Reaction",
+    "effect_type": "stun",
+    "art_path": "res://art/cards_unique_final/chazz_reaction_05.png",
+    "sha256": "e40a8ff1a54d7f8d6d9f67eb91d2510ecf3b7c9dfd08c812472c938eafe53f28"
+  },
+  {
+    "id": "chazz_reaction_06",
+    "name": "Hold the Banner",
+    "deck": "chazz",
+    "type": "Reaction",
+    "effect_type": "tax",
+    "art_path": "res://art/cards_unique_final/chazz_reaction_06.png",
+    "sha256": "481fbe6237e115850372cda52556f46c5567820fe405eeca1bf782bf7eab4bcf"
+  },
+  {
+    "id": "chazz_gear_01",
+    "name": "Blue Megaphone",
+    "deck": "chazz",
+    "type": "Gear",
+    "effect_type": "buff",
+    "art_path": "res://art/cards_unique_final/chazz_gear_01.png",
+    "sha256": "ff5cfcae8c6c3896e021a57113a6f33658f5332e88ff7ab214b20e4b8e878c65"
+  },
+  {
+    "id": "chazz_gear_02",
+    "name": "Headset of Belief",
+    "deck": "chazz",
+    "type": "Gear",
+    "effect_type": "heal",
+    "art_path": "res://art/cards_unique_final/chazz_gear_02.png",
+    "sha256": "8124c67907091cac5fbe1ac9feb7ba97c9e4c1ad843a8545dcbe76b00afc5a83"
+  },
+  {
+    "id": "chazz_gear_03",
+    "name": "Crowd Sign Pack",
+    "deck": "chazz",
+    "type": "Gear",
+    "effect_type": "energy",
+    "art_path": "res://art/cards_unique_final/chazz_gear_03.png",
+    "sha256": "52f0cfacc92a5c79b77b7d33913a84257dfcc1b8ab061b5976955e45129f31cb"
+  },
+  {
+    "id": "chazz_gear_04",
+    "name": "Supporter Jacket",
+    "deck": "chazz",
+    "type": "Gear",
+    "effect_type": "draw",
+    "art_path": "res://art/cards_unique_final/chazz_gear_04.png",
+    "sha256": "a517ab2a1758c252191ac6c78896e24b32d5ce0550ce17907856393081ec7a08"
+  },
+  {
+    "id": "chazz_finale_01",
+    "name": "Never Bet on Lucas",
+    "deck": "chazz",
+    "type": "Finale",
+    "effect_type": "damage",
+    "art_path": "res://art/cards_unique_final/chazz_finale_01.png",
+    "sha256": "06e4329be8ae2648c838afe61fb599834c13aef3f11e37f3abeb73d90e4d9892"
+  },
+  {
+    "id": "chazz_finale_02",
+    "name": "Arena Uplift",
+    "deck": "chazz",
+    "type": "Finale",
+    "effect_type": "resource",
+    "art_path": "res://art/cards_unique_final/chazz_finale_02.png",
+    "sha256": "7f034a58f5516482cd75ed809ff6b9b4c9f8d23cc8d3967d53a6fefb472600bb"
+  },
+  {
+    "id": "chazz_finale_03",
+    "name": "Everyone Can Win",
+    "deck": "chazz",
+    "type": "Finale",
+    "effect_type": "revive",
+    "art_path": "res://art/cards_unique_final/chazz_finale_03.png",
+    "sha256": "077b005af3c2bc9ccf3798c5edcb6700283f907fc89191897e01a4471630df19"
+  },
+  {
+    "id": "lev_legend_01",
+    "name": "Poolside Shooter",
+    "deck": "lev",
+    "type": "Legend",
+    "effect_type": "summon_buff",
+    "art_path": "res://art/cards_unique_final/lev_legend_01.png",
+    "sha256": "b333d152dad5787b095d1d8f2d4ccce57de1444b8ca40e08c53e70ad8da88e38"
+  },
+  {
+    "id": "lev_legend_02",
+    "name": "Travel Voucher Ace",
+    "deck": "lev",
+    "type": "Legend",
+    "effect_type": "draw",
+    "art_path": "res://art/cards_unique_final/lev_legend_02.png",
+    "sha256": "9d0934a96961a91bc50981256598021d1c23eb1ed11342fcf0c57e69e9d5888f"
+  },
+  {
+    "id": "lev_legend_03",
+    "name": "Island Guard",
+    "deck": "lev",
+    "type": "Legend",
+    "effect_type": "heal",
+    "art_path": "res://art/cards_unique_final/lev_legend_03.png",
+    "sha256": "0cebc29c994ae81dd4319e675b93582dd4004058c5985c5a597c779e72602047"
+  },
+  {
+    "id": "lev_legend_04",
+    "name": "Sunset Handler",
+    "deck": "lev",
+    "type": "Legend",
+    "effect_type": "stun",
+    "art_path": "res://art/cards_unique_final/lev_legend_04.png",
+    "sha256": "675c9524d02270c0bd3969da203288f7f885b8977458de72422bae088de40700"
+  },
+  {
+    "id": "lev_legend_05",
+    "name": "Vacation Facilitator",
+    "deck": "lev",
+    "type": "Legend",
+    "effect_type": "energy",
+    "art_path": "res://art/cards_unique_final/lev_legend_05.png",
+    "sha256": "6b907cef51c527d030c76edd0cb286967255977fd37efac202c9e5d692376d97"
+  },
+  {
+    "id": "lev_legend_06",
+    "name": "Bucket Tourist",
+    "deck": "lev",
+    "type": "Legend",
+    "effect_type": "buff",
+    "art_path": "res://art/cards_unique_final/lev_legend_06.png",
+    "sha256": "a61110e407ef8f8af85c917426ac54e3c620ccb08090a685ff7ec69f6debb6ef"
+  },
+  {
+    "id": "lev_legend_07",
+    "name": "Resort Playmaker",
+    "deck": "lev",
+    "type": "Legend",
+    "effect_type": "damage",
+    "art_path": "res://art/cards_unique_final/lev_legend_07.png",
+    "sha256": "d0b5fd7866369539d0ddcfc8f73c433286577a21123060af7d204ea834114257"
+  },
+  {
+    "id": "lev_legend_08",
+    "name": "Passport Closer",
+    "deck": "lev",
+    "type": "Legend",
+    "effect_type": "resource",
+    "art_path": "res://art/cards_unique_final/lev_legend_08.png",
+    "sha256": "c1be0930add983aa09f5e53b322b2781788c07e8fd216b16699052c9f26e16d0"
+  },
+  {
+    "id": "lev_move_01",
+    "name": "Overseas Mode",
+    "deck": "lev",
+    "type": "Move",
+    "effect_type": "energy",
+    "art_path": "res://art/cards_unique_final/lev_move_01.png",
+    "sha256": "f948a0d2dfca8d0d7cb791c253136a35f95216c45c31c824261e88af512d9f76"
+  },
+  {
+    "id": "lev_move_02",
+    "name": "Good Times",
+    "deck": "lev",
+    "type": "Move",
+    "effect_type": "draw",
+    "art_path": "res://art/cards_unique_final/lev_move_02.png",
+    "sha256": "34b4f6bdcd8e305c06f686157b56e9230618ef23165af05bddc6a3364a482848"
+  },
+  {
+    "id": "lev_move_03",
+    "name": "2K Energy",
+    "deck": "lev",
+    "type": "Move",
+    "effect_type": "heal",
+    "art_path": "res://art/cards_unique_final/lev_move_03.png",
+    "sha256": "391e44028c5ee910f3aac79dbe34a086470c78edcfd083e3e992af442f74d6b7"
+  },
+  {
+    "id": "lev_move_04",
+    "name": "Cutwater Connoisseur",
+    "deck": "lev",
+    "type": "Move",
+    "effect_type": "buff",
+    "art_path": "res://art/cards_unique_final/lev_move_04.png",
+    "sha256": "60fa6e085118a6e7c5efccbcf808f7b9af4e6bcf51b2f6039e11df884dc90857"
+  },
+  {
+    "id": "lev_move_05",
+    "name": "Beach Crossover",
+    "deck": "lev",
+    "type": "Move",
+    "effect_type": "energy",
+    "art_path": "res://art/cards_unique_final/lev_move_05.png",
+    "sha256": "40a9214afdeb51a96abe215559a5923f29dd4417ed473fd7efef3971279ba271"
+  },
+  {
+    "id": "lev_move_06",
+    "name": "Boarding Call",
+    "deck": "lev",
+    "type": "Move",
+    "effect_type": "stun",
+    "art_path": "res://art/cards_unique_final/lev_move_06.png",
+    "sha256": "f218834b7687f193d5f933fea575aad726223bb842e584edd572dbca9aeb3db1"
+  },
+  {
+    "id": "lev_move_07",
+    "name": "Skyline Bucket",
+    "deck": "lev",
+    "type": "Move",
+    "effect_type": "tax",
+    "art_path": "res://art/cards_unique_final/lev_move_07.png",
+    "sha256": "6348cd3395b3cc3b84d6352de6f3f502b040551d1c2c2e393d0ca9f51198f993"
+  },
+  {
+    "id": "lev_move_08",
+    "name": "Passport Step",
+    "deck": "lev",
+    "type": "Move",
+    "effect_type": "damage",
+    "art_path": "res://art/cards_unique_final/lev_move_08.png",
+    "sha256": "6fd53f6ec43157cfd34ee596c73c7c4709291b6a96ffe8fa71c01dd1fb371f4b"
+  },
+  {
+    "id": "lev_reaction_01",
+    "name": "Smooth Landing",
+    "deck": "lev",
+    "type": "Reaction",
+    "effect_type": "shield",
+    "art_path": "res://art/cards_unique_final/lev_reaction_01.png",
+    "sha256": "b5b51d0859b0ad6f622a6e532bcd3eefc169f63c1ab6cf4a9b6fc3e5cb39a78a"
+  },
+  {
+    "id": "lev_reaction_02",
+    "name": "Vacation Shield",
+    "deck": "lev",
+    "type": "Reaction",
+    "effect_type": "buff",
+    "art_path": "res://art/cards_unique_final/lev_reaction_02.png",
+    "sha256": "a08a1372c13a3b6e0f21d79f58e52056f218d2224d3168692c536086f9f5542b"
+  },
+  {
+    "id": "lev_reaction_03",
+    "name": "Not Today Jetlag",
+    "deck": "lev",
+    "type": "Reaction",
+    "effect_type": "damage",
+    "art_path": "res://art/cards_unique_final/lev_reaction_03.png",
+    "sha256": "3f8c29b4871e5e91711119c703ed341e2d537c19fce41d6b7163a234610dd3bc"
+  },
+  {
+    "id": "lev_reaction_04",
+    "name": "Wave Runner",
+    "deck": "lev",
+    "type": "Reaction",
+    "effect_type": "draw",
+    "art_path": "res://art/cards_unique_final/lev_reaction_04.png",
+    "sha256": "86d99d5b138e4f7a1980cd2194b9ea9c6a78702c04dc4b634eeb0cd17c04a107"
+  },
+  {
+    "id": "lev_reaction_05",
+    "name": "Resort Reset",
+    "deck": "lev",
+    "type": "Reaction",
+    "effect_type": "stun",
+    "art_path": "res://art/cards_unique_final/lev_reaction_05.png",
+    "sha256": "1cca4f87f70f4d08890b969c5366ba2c2ffa620cf84ccd8b969ea864d4bc6ef6"
+  },
+  {
+    "id": "lev_reaction_06",
+    "name": "Poolside Pivot",
+    "deck": "lev",
+    "type": "Reaction",
+    "effect_type": "tax",
+    "art_path": "res://art/cards_unique_final/lev_reaction_06.png",
+    "sha256": "fa845e8d1c591b16a879b681b0f3c68db53feadf7ebe1f6e28382ef7b13518ef"
+  },
+  {
+    "id": "lev_gear_01",
+    "name": "Traveler's Passport",
+    "deck": "lev",
+    "type": "Gear",
+    "effect_type": "buff",
+    "art_path": "res://art/cards_unique_final/lev_gear_01.png",
+    "sha256": "b5c54df1432708e8f170d71705396280a6c8e6cde9b953c3ae1ce9b9017fdd10"
+  },
+  {
+    "id": "lev_gear_02",
+    "name": "Island Can Cooler",
+    "deck": "lev",
+    "type": "Gear",
+    "effect_type": "heal",
+    "art_path": "res://art/cards_unique_final/lev_gear_02.png",
+    "sha256": "a3d1fece6ba06ffe27b769f050b5fedd433fee76b6babb6fe166ec6f29f90bd5"
+  },
+  {
+    "id": "lev_gear_03",
+    "name": "Gold Boarding Pass",
+    "deck": "lev",
+    "type": "Gear",
+    "effect_type": "energy",
+    "art_path": "res://art/cards_unique_final/lev_gear_03.png",
+    "sha256": "38fdf16feae6a4a218a7900b23d98a0100004e8a643429f61d6afacd8dcf9fd8"
+  },
+  {
+    "id": "lev_gear_04",
+    "name": "Sunset Controller",
+    "deck": "lev",
+    "type": "Gear",
+    "effect_type": "draw",
+    "art_path": "res://art/cards_unique_final/lev_gear_04.png",
+    "sha256": "cd281e296384aed3859292f927109139f4c3389cd537530ea5bc83a65a8f43e4"
+  },
+  {
+    "id": "lev_finale_01",
+    "name": "Same Buckets",
+    "deck": "lev",
+    "type": "Finale",
+    "effect_type": "damage",
+    "art_path": "res://art/cards_unique_final/lev_finale_01.png",
+    "sha256": "de72f52e9d4ec8d7fa0af7920e6b1089388757acc5e2db83a8c6c4ed0b790e44"
+  },
+  {
+    "id": "lev_finale_02",
+    "name": "Destination Clutch",
+    "deck": "lev",
+    "type": "Finale",
+    "effect_type": "resource",
+    "art_path": "res://art/cards_unique_final/lev_finale_02.png",
+    "sha256": "86613fb4dab3d66d6346c5f606cac4d29c51db2890ff9d15581e8e7bd803e5b7"
+  },
+  {
+    "id": "lev_finale_03",
+    "name": "Global Hooper Energy",
+    "deck": "lev",
+    "type": "Finale",
+    "effect_type": "revive",
+    "art_path": "res://art/cards_unique_final/lev_finale_03.png",
+    "sha256": "fb892dc27f2a36cadd1fc7df17148e05075f291d5dfca7b5917eb0fe162979d2"
+  }
+]
